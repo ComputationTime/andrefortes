@@ -216,7 +216,6 @@ const Header = ({ scrollTo, activeSection, setViewingDocument }) => {
 
   const docNavItems = [
     { id: 'resume', title: 'Resume' },
-    { id: 'cv', title: 'CV' },
   ];
 
   return (
@@ -764,7 +763,7 @@ const ArticlePage = ({ article, onBack }) => (
 
 const DocumentViewer = ({ docType, onBack }) => {
   // In a real Next.js app, these URLs would point to files in your /public directory
-  const pdfUrl = docType === 'resume' ? '/test.pdf' : '/test.pdf';
+  const pdfUrl = '/resume.pdf';
 
   return (
     <div className="bg-slate-200">
